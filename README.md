@@ -251,5 +251,3 @@ This project demonstrates the effectiveness of deep learning models in automated
 
 **Sai Eswari P**
 
-- GitHub: https://github.com/your-username
-- LinkedIn: https://linkedin.com/in/your-profile
